@@ -22,13 +22,19 @@
     }
     .hero p{
         font-size: 0%;
-
+    }
+    .hero a{
+        margin-bottom: 0px;
+        padding: 12px;
+        border-radius: 24px;
     }
     .hero h1{
         background: #dedddd91;
         backdrop-filter: blur(10px);
-        padding: 5%;
+        padding: 8px;
+        border: 1px solid rgb(16, 16, 16);
         border-radius: 20px;
+        margin-bottom: 0px;
     }
     .b2_grid{
         display: flex;

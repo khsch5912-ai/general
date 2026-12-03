@@ -38,7 +38,7 @@ a {
 
 }
 body{
-        background: #f0f4de;
+    background: #f7f3e8;
 }
 header{
     display: flex;
@@ -47,18 +47,19 @@ header{
     justify-content: center;
     position: fixed;
     z-index: 1000;
-    background: var(--7);
+    background:#1f1f1f76;
     width: 100%;
     padding: 1%;
     backdrop-filter: blur(10px);
     gap: 10px;
+    border-bottom: 1px solid #fff;
 }
 header a {
     font-family: f_2;
     font-weight: 600;
     font-size: 120%;
     text-decoration: none;
-    color: var(--6);
+    color: #fff;
 }
 header a:hover{
     filter: invert();
